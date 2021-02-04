@@ -16,7 +16,7 @@ Model | SNLI | IMDb | TREC
 
 Name | Task/Domain | #Cls | Download | For Subm. | Impl.d
 --- | --- | --- | --- | --- | ---
-SNLI | Textual Entailment | 3 | [`snli`](https://huggingface.co/datasets/viewer/?dataset=snli) | ✅ | ❌
+SNLI | Textual Entailment | 3 | [`snli`](https://huggingface.co/datasets/viewer/?dataset=snli) | ✅ | ✅
 IMDb | Sentiment Analysis | 2 | [`imdb`](https://huggingface.co/datasets/viewer/?dataset=imdb) | ✅ | ✅
 TREC | Question Classification | 6 | [`trec`](https://huggingface.co/datasets/viewer/?dataset=trec) | ✅ | ❌
 X-Stance | Stance Classification | 2 | [`x_stance`](https://huggingface.co/datasets/viewer/?dataset=x_stance)
@@ -25,7 +25,7 @@ PAWS | Paraphrase Identification | 2 | [`paws`](https://huggingface.co/datasets/
 
 ---
 
-# Heatmap Visualisation Tools
+# Heatmap Visualisation
 
-Ecco: https://github.com/jalammar/ecco  
-displacy: https://nbviewer.jupyter.org/github/galtay/displacy_token_heat/blob/master/token_heat.ipynb
+* [Ecco](https://github.com/jalammar/ecco)
+* [displacy](https://nbviewer.jupyter.org/github/galtay/displacy_token_heat/blob/master/token_heat.ipynb)
