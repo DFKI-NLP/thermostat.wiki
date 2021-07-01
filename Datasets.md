@@ -32,3 +32,12 @@ Name | 🤗 | Tested
 --- | --- | ---
 BERT | [`aychang/bert-base-cased-trec-coarse`](https://huggingface.co/aychang/bert-base-cased-trec-coarse)
 DistilBERT | [`aychang/distilbert-base-cased-trec-coarse`](https://huggingface.co/aychang/distilbert-base-cased-trec-coarse)
+
+
+### HANS
+Apply MNLI-trained models (already in-place)
+
+### PAWS
+Apply QQP-trained models (see table above)
+
+### SQuAD
