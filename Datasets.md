@@ -1,5 +1,3 @@
-## Datasets
-
 ### SST-2
 
 SST-2 is a sentiment analysis dataset with 2 classes and part of the [`glue`](https://huggingface.co/datasets/viewer/?dataset=glue&config=sst2) benchmark.
